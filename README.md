@@ -26,7 +26,7 @@
 
 | Ashish Ranjan | 1TE24CS073 |
 
-| Rishav Kumar Singh | 1TE24CS24S |
+| Rishav Kumar Singh | 1TE24CS243 |
 
 | Dheeraj Kumar Adiandhra | 1TE24CS104 |
 
